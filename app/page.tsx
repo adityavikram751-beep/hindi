@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 import {
   FaFacebookF,
   FaInstagram,
@@ -96,14 +97,20 @@ export default function Home() {
 
       {/* Brand header — static, always visible */}
       <header className="absolute top-8 left-1/2 z-20 flex -translate-x-1/2 items-center gap-3 rounded-full border border-[#d4af37]/20 bg-[#170a06]/40 px-6 py-2 backdrop-blur-md">
-        <GiLotusFlower className="text-2xl text-[#ff9933] drop-shadow-[0_0_6px_rgba(255,153,51,0.6)]" />
+        <Image
+          src="/hindlogo.png.jpeg"
+          alt="Hindigenous logo"
+          width={40}
+          height={40}
+          className="h-10 w-10 rounded-full object-contain"
+          priority
+        />
         <span
           style={{ fontFamily: "'Yatra One', cursive" }}
           className="text-2xl tracking-wide text-[#f5e6d3] md:text-3xl"
         >
           HIND<span className="text-[#ff9933]">I</span>GENOUS
         </span>
-        <GiLotusFlower className="text-2xl text-[#ff9933] drop-shadow-[0_0_6px_rgba(255,153,51,0.6)]" />
       </header>
 
       {/* Floating diyas instead of generic dots */}
@@ -206,7 +213,7 @@ export default function Home() {
             आ नो भद्राः क्रतवो यन्तु विश्वतः
           </p>
           <p className="mt-2 text-sm italic text-[#f5e6d3]/50">
-            "Let noble thoughts come to us from every direction." — Rigveda
+            &ldquo;Let noble thoughts come to us from every direction.&rdquo; — Rigveda
           </p>
         </div>
 
